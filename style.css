@@ -1,97 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
 }
 
 body {
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #f6f9fc, #eef2f7);
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  margin: 0;
+  padding: 20px;
 }
 
-.container {
-  width: 380px;
-  background: #ffffff;
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-  padding: 24px;
+.faq-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
 }
 
-.title {
-  font-size: 20px;
-  font-weight: 600;
-  margin-bottom: 20px;
-  color: #2d3748;
+.faq-title {
   text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
 }
 
-.draggable-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
 }
 
-.draggable-list li {
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-question {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  text-align: left;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding: 14px 16px;
-  margin-bottom: 14px;
-  background: #f9fafb;
-  border: 1px solid #e5e7eb;
-  border-radius: 12px;
-  cursor: grab;
-  transition: all 0.25s ease;
-}
-
-.draggable-list li:active { cursor: grabbing; }
-
-.draggable-list li:hover {
-  background: #f3f4f6;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-}
-
-.profile {
-  display: flex;
   align-items: center;
-  gap: 12px;
+  color: #333;
+  transition: color 0.3s ease;
 }
 
-.profile img {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid #e5e7eb;
+.faq-question:hover {
+  color: #007BFF;
 }
 
-.name {
-  font-size: 16px;
-  font-weight: 500;
-  color: #1f2937;
+.arrow {
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
 }
 
-.drag-icon {
-  font-size: 20px;
-  color: #9ca3af;
-  cursor: grab;
-  transition: color 0.2s, 0.1s ease;
-}
-
-.drag-icon:active { cursor: grabbing; }
-
-.draggable-list li:hover .drag-icon {
-  color: #4b5563;
-}
-
-/* dragging */
-.dragging {
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
   opacity: 0;
-  transform: scale(1.02);
+}
+
+.faq-answer p {
+  margin-top: 10px;
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Active  */
+.faq-item.active .faq-answer {
+  max-height: 200px;
+  opacity: 1;
+}
+
+.faq-item.active .arrow {
+  transform: rotate(45deg);
+  color: #007BFF;
 }

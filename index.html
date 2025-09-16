@@ -3,47 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Modern Drag & Drop List</title>
+  <title>FAQ Accordion</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-  <div class="container">
-    <h2 class="title">Team Members</h2>
+  <section class="faq-container">
+    <h1 class="faq-title">Frequently Asked Questions</h1>
 
-    <ul class="draggable-list">
-        <li draggable="true">
-        <div class="profile">
-          <img src="https://i.pravatar.cc/60?img=1" draggable="false" alt="Person 1">
-          <span class="name">John Doe</span>
-        </div>
-        <i class="fas fa-grip-lines drag-icon"></i>
-        </li>
-        <li draggable="true">
-        <div class="profile">
-          <img src="https://i.pravatar.cc/60?img=2" draggable="false" alt="Person 2">
-          <span class="name">Emma Smith</span>
-        </div>
-        <i class="fas fa-grip-lines drag-icon"></i>
-        </li>
-        <li draggable="true">
-        <div class="profile">
-          <img src="https://i.pravatar.cc/60?img=3" draggable="false" alt="Person 3">
-          <span class="name">Michael Lee</span>
-        </div>
-        <i class="fas fa-grip-lines drag-icon"></i>
-        </li>
-        <li draggable="true">
-        <div class="profile">
-          <img src="https://i.pravatar.cc/60?img=4" draggable="false" alt="Person 4">
-          <span class="name">Sophia Brown</span>
-        </div>
-        <i class="fas fa-grip-lines drag-icon"></i>
-        </li>
-    </ul>
+    <div class="faq-item active">
+      <button class="faq-question">
+        What is JavaScript?
+        <span class="arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>JavaScript is a programming language used to make web pages interactive and dynamic.</p>
+      </div>
+    </div>
 
-  </div>
-  <!--JavaScript-->
-  <script src="app.js" ></script>
+    <div class="faq-item">
+      <button class="faq-question">
+        How does an accordion work?
+        <span class="arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>An accordion hides and shows content when you click on the headers, keeping the page clean and organized.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Why should I learn JavaScript?
+        <span class="arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Because it is one of the most in-demand languages, powering most of the interactive web applications today.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="app.js"></script>
 </body>
 </html>
