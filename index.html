@@ -3,45 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQ Accordion</title>
+  <title>File Upload Preview</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-  <section class="faq-container">
-    <h1 class="faq-title">Frequently Asked Questions</h1>
-
-    <div class="faq-item active">
-      <button class="faq-question">
-        What is JavaScript?
-        <span class="arrow">+</span>
-      </button>
-      <div class="faq-answer">
-        <p>JavaScript is a programming language used to make web pages interactive and dynamic.</p>
+  <div class="upload-container">
+    <h2>Upload Your File</h2>
+    
+    <div class="content">
+      <div class="preview">
+        <p id="placeholder">No file choosen</p>
       </div>
+      <label for="fileInput">Upload File</label>
+      <input type="file" id="fileInput" hidden>
     </div>
-
-    <div class="faq-item">
-      <button class="faq-question">
-        How does an accordion work?
-        <span class="arrow">+</span>
-      </button>
-      <div class="faq-answer">
-        <p>An accordion hides and shows content when you click on the headers, keeping the page clean and organized.</p>
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <button class="faq-question">
-        Why should I learn JavaScript?
-        <span class="arrow">+</span>
-      </button>
-      <div class="faq-answer">
-        <p>Because it is one of the most in-demand languages, powering most of the interactive web applications today.</p>
-      </div>
-    </div>
-
-  </section>
-
+  </div>
+  <!--JavaScript-->
   <script src="app.js"></script>
 </body>
 </html>
